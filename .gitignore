@@ -1,3 +1,1 @@
-*.log
-logs/*
-!rare_critical_logs.log
+Nothing should be ignored in this case, as the changes consist only of source files (.js, .html) and a config/markdown file (.MD), with no build artifacts, dependencies, or temporary files present.
